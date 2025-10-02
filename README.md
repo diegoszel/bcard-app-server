@@ -1,26 +1,30 @@
-# Business Card App Server
+# 📇 Business Card App Server
 
-A comprehensive Node.js REST API server for managing business cards and user authentication. This application provides endpoints for user registration, authentication, business card management, and file uploads.
+An elegant Node.js REST API for managing users and business cards — with JWT auth, MongoDB, validation, logging, and static files.
 
-## 🚀 Features
+---
 
-- **User Management**: Registration, login, profile management with role-based access (Admin, Business, Regular users)
-- **Business Card Management**: Create, read, update, delete, and like business cards
-- **Authentication**: JWT-based authentication with middleware protection
-- **File Uploads**: Support for image uploads with static file serving
-- **Database Integration**: MongoDB with Mongoose ODM
-- **Validation**: Comprehensive input validation using Joi
-- **Logging**: Morgan and file-based logging system
-- **CORS Support**: Cross-origin resource sharing configuration
-- **Error Handling**: Centralized error handling middleware
+## ✨ Features
 
-## 📋 Prerequisites
+- **👤 User Management**: Register, login, update, toggle business status (Admin, Business, Regular)
+- **💳 Business Cards**: Create, read, update, delete, like/unlike
+- **🔐 Authentication**: JWT-based protection with role checks
+- **🖼️ Static Files**: Serve images, docs, sounds, videos
+- **🗄️ Database**: MongoDB via Mongoose
+- **✅ Validation**: Robust Joi input validation
+- **🧩 Middleware**: CORS, logging, error handling
+
+---
+
+## 🧰 Prerequisites
 
 - Node.js (v14 or higher)
 - MongoDB (local or MongoDB Atlas)
-- npm or yarn package manager
+- npm or yarn
 
-## 🛠️ Installation
+---
+
+## ⚙️ Installation
 
 1. **Clone the repository**
    ```bash
@@ -48,35 +52,39 @@ A comprehensive Node.js REST API server for managing business cards and user aut
    - For local MongoDB: Ensure MongoDB is running locally
    - For MongoDB Atlas: Update connection string in `db/dataBases/connectToAtlas.js`
 
-## 🚀 Running the Application
+---
 
-### Development Mode
+## 🚀 Run
+
+### 🧪 Development
 ```bash
 npm run dev
 ```
 This will start the server with nodemon for auto-restart on file changes.
 
-### Production Mode
+### 🚢 Production
 ```bash
 npm start
 ```
 
 The server will start on `http://localhost:8181` (default port).
 
-## 📚 API Endpoints
+---
 
-### Authentication
+## 🌐 API Endpoints
+
+### 🔑 Authentication
 - `POST /users` - Register a new user
 - `POST /users/login` - User login (returns JWT token)
 
-### Users
+### 👥 Users
 - `GET /users` - Get all users (Admin only)
 - `GET /users/:id` - Get user by ID
 - `PUT /users/:id` - Update user profile
 - `PATCH /users/:id` - Change user business status
 - `DELETE /users/:id` - Delete user
 
-### Business Cards
+### 🪪 Business Cards
 - `GET /cards` - Get all business cards
 - `GET /cards/my-cards` - Get current user's cards (requires auth)
 - `GET /cards/:id` - Get specific business card
@@ -85,7 +93,7 @@ The server will start on `http://localhost:8181` (default port).
 - `PATCH /cards/:id` - Like/unlike business card
 - `DELETE /cards/:id` - Delete business card
 
-### Static Files
+### 🗂️ Static Files
 - `GET /images/*` - Serve uploaded images
 - `GET /docs/*` - Serve documentation files
 - `GET /sounds/*` - Serve audio files
@@ -98,6 +106,8 @@ The API uses JWT (JSON Web Tokens) for authentication. Include the token in the 
 ```
 x-auth-token: your_jwt_token_here
 ```
+
+---
 
 ## 📊 Data Models
 
@@ -134,7 +144,9 @@ x-auth-token: your_jwt_token_here
 }
 ```
 
-## 🏗️ Project Structure
+---
+
+## 🧱 Project Structure
 
 ```
 bcard-app-server/
@@ -161,21 +173,27 @@ bcard-app-server/
 └── utils/                  # Utility functions
 ```
 
-## 🛡️ Security Features
+---
 
-- Password hashing using bcryptjs
-- JWT token-based authentication
-- Input validation and sanitization
-- CORS configuration
-- Role-based access control
-- SQL injection prevention through Mongoose
+## 🛡️ Security
 
-## 📝 Logging
+- 🔑 Password hashing using bcryptjs
+- 🎫 JWT token-based authentication
+- ✅ Input validation and sanitization
+- 🔄 CORS configuration
+- 🧩 Role-based access control
+- 🛡️ Injection prevention via Mongoose
+
+---
+
+## 📈 Logging
 
 The application includes comprehensive logging:
-- Morgan HTTP request logger
-- File-based logging with daily rotation
-- Error logging and tracking
+- 🧾 Morgan HTTP request logger
+- 📁 File-based logging with daily rotation
+- 🚨 Error logging and tracking
+
+---
 
 ## 🧪 Testing
 
@@ -183,9 +201,11 @@ Test files are available in the `tests/` directory:
 - `testCors.html` - CORS testing
 - `testStatic.html` - Static file serving testing
 
+---
+
 ## 📦 Dependencies
 
-### Production Dependencies
+### Runtime
 - **express**: Web framework
 - **mongoose**: MongoDB ODM
 - **jsonwebtoken**: JWT authentication
@@ -197,8 +217,10 @@ Test files are available in the `tests/` directory:
 - **chalk**: Terminal string styling
 - **lodash**: Utility library
 
-### Development Dependencies
+### Development
 - **nodemon**: Development server with auto-restart
+
+---
 
 ## 🤝 Contributing
 
@@ -208,13 +230,19 @@ Test files are available in the `tests/` directory:
 4. Push to the branch
 5. Create a Pull Request
 
+---
+
 ## 📄 License
 
 This project is licensed under the ISC License.
 
+---
+
 ## 👨‍💻 Author
 
 **Diego Szelepski**
+
+---
 
 ## 📞 Support
 
